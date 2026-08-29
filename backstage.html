@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Backstage — Le Club Pop-Corn</title>
+  <meta name="description" content="Anecdotes de jobs saisonniers et coulisses du monde du loisir, racontées par le Club Pop-Corn.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu-principal">Aller au contenu</a>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ==========================================================
+       HEADER / NAVIGATION
+       ========================================================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <span class="logo__mark" aria-hidden="true">🍿</span>
+        Le Club Pop-Corn
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-menu__links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="parcs.html">Parcs d'attractions</a></li>
+          <li><a href="cine.html">Pop-Corn &amp; Ciné</a></li>
+          <li><a href="backstage.html" aria-current="page">Backstage</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+
+    <!-- ==========================================================
+         EN-TÊTE DE PAGE
+         ========================================================== -->
+    <section class="page-hero halftone">
+      <div class="container">
+        <p class="eyebrow" style="background: var(--color-secondaire);">Le journal du club</p>
+        <h1>Backstage</h1>
+        <p>Ce qui se passe derrière les grilles des parcs : anecdotes de jobs saisonniers, galères et fous rires du monde du loisir.</p>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         FIL D'ANECDOTES (JOURNAL)
+         ========================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="journal">
+
+          <article class="journal-entry">
+            <div class="journal-entry__meta">
+              <span class="journal-entry__date">Juillet 2024</span>
+              <span class="journal-entry__tag">Anecdote</span>
+            </div>
+            <h3>Le jour où l'attraction est tombée en panne... avec moi dedans</h3>
+            <p>Trois ans en tant qu'opérateur d'attraction, et c'est arrivé une seule fois : un arrêt d'urgence en plein looping. Les visiteurs ont paniqué, moi j'ai récité la procédure comme un robot. Rétrospectivement, c'est le jour où j'ai compris que ce métier demande un sang-froid qu'on ne soupçonne pas.</p>
+          </article>
+
+          <article class="journal-entry">
+            <div class="journal-entry__meta">
+              <span class="journal-entry__date">Mars 2024</span>
+              <span class="journal-entry__tag">Coulisses</span>
+            </div>
+            <h3>Ce que personne ne voit avant l'ouverture des grilles</h3>
+            <p>Deux heures avant l'ouverture au public, les parcs sont des chantiers en pleine effervescence : tests de sécurité, mascottes qui s'échauffent, jardiniers qui courent après une feuille morte. Le grand spectacle commence bien avant que le premier visiteur ne passe le tourniquet.</p>
+          </article>
+
+          <article class="journal-entry">
+            <div class="journal-entry__meta">
+              <span class="journal-entry__date">Septembre 2023</span>
+              <span class="journal-entry__tag">Job saisonnier</span>
+            </div>
+            <h3>Vendre des glaces sous 38°C, ou l'art de sourire quand même</h3>
+            <p>Un été entier derrière un stand de glaces, à débiter la même blague deux cents fois par jour pour garder le sourire. J'y ai surtout appris que l'ambiance d'un parc tient autant aux attractions qu'aux petites interactions avec le personnel.</p>
+          </article>
+
+          <article class="journal-entry">
+            <div class="journal-entry__meta">
+              <span class="journal-entry__date">Juin 2022</span>
+              <span class="journal-entry__tag">Anecdote</span>
+            </div>
+            <h3>La fois où j'ai improvisé un spectacle entier</h3>
+            <p>Un comédien absent au dernier moment, une scène vide vingt minutes avant le show : j'ai enfilé le costume sans jamais avoir répété une seule réplique. Le public n'a rien vu, mais moi je n'ai plus jamais regardé un spectacle de parc de la même façon.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         BANNIÈRE CTA
+         ========================================================== -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2>Toi aussi tu as bossé dans le loisir ?</h2>
+        <p>J'adore échanger avec d'anciens saisonniers — viens me raconter tes propres coulisses.</p>
+        <a href="index.html" class="btn btn--primary">Retour à l'accueil</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================
+       FOOTER
+       ========================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="index.html" class="logo">
+          <span class="logo__mark" aria-hidden="true">🍿</span>
+          Le Club Pop-Corn
+        </a>
+        <div class="social-links">
+          <a href="#" aria-label="Le Club Pop-Corn sur Instagram">IG</a>
+          <a href="#" aria-label="Le Club Pop-Corn sur X">X</a>
+          <a href="#" aria-label="Le Club Pop-Corn sur YouTube">YT</a>
+        </div>
+        <p class="footer-copy">&copy; <span id="anneeCourante">2026</span> Le Club Pop-Corn. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

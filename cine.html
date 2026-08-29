@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pop-Corn &amp; Ciné — Le Club Pop-Corn</title>
+  <meta name="description" content="Critiques de films récents notées sur 10, avec un ton franc et une esthétique BD pop-art.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu-principal">Aller au contenu</a>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ==========================================================
+       HEADER / NAVIGATION
+       ========================================================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <span class="logo__mark" aria-hidden="true">🍿</span>
+        Le Club Pop-Corn
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-menu__links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="parcs.html">Parcs d'attractions</a></li>
+          <li><a href="cine.html" aria-current="page">Pop-Corn &amp; Ciné</a></li>
+          <li><a href="backstage.html">Backstage</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+
+    <!-- ==========================================================
+         EN-TÊTE DE PAGE
+         ========================================================== -->
+    <section class="page-hero halftone">
+      <div class="container">
+        <p class="eyebrow">Notes sans complaisance</p>
+        <h1>Pop-Corn &amp; Ciné</h1>
+        <p>Mes avis sur les films et séries récents, notés sur 10 et sans langue de bois — le pop-corn est à volonté, la flatterie non.</p>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         GRILLE DE FILMS
+         ========================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="card-grid">
+
+          <article class="film-card">
+            <div class="film-card__poster film-card__poster--violet">
+              <span aria-hidden="true">👾</span>
+              <span class="film-card__badge"><span class="note">8.5</span><span class="sur10">/10</span></span>
+            </div>
+            <div class="film-card__body">
+              <span class="film-card__tag">Science-fiction</span>
+              <h3>Néon Fracture</h3>
+              <p class="film-card__excerpt">Un space-opera visuellement ébouriffant qui compense un scénario simple par une mise en scène qui claque.</p>
+              <a href="#" class="film-card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+          <article class="film-card">
+            <div class="film-card__poster film-card__poster--orange">
+              <span aria-hidden="true">🕵️</span>
+              <span class="film-card__badge"><span class="note">7</span><span class="sur10">/10</span></span>
+            </div>
+            <div class="film-card__body">
+              <span class="film-card__tag">Thriller</span>
+              <h3>L'Heure Grise</h3>
+              <p class="film-card__excerpt">Une enquête glaçante à Marseille, portée par un duo d'acteurs impeccable mais un dernier acte trop pressé.</p>
+              <a href="#" class="film-card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+          <article class="film-card">
+            <div class="film-card__poster film-card__poster--menthe">
+              <span aria-hidden="true">👑</span>
+              <span class="film-card__badge"><span class="note">9.5</span><span class="sur10">/10</span></span>
+            </div>
+            <div class="film-card__body">
+              <span class="film-card__tag">Série · Saison 2</span>
+              <h3>Couronne de Poche</h3>
+              <p class="film-card__excerpt">La série la plus jubilatoire de l'année : dialogues affûtés, casting parfait, twist final qui laisse sur le carreau.</p>
+              <a href="#" class="film-card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+          <article class="film-card">
+            <div class="film-card__poster film-card__poster--rose">
+              <span aria-hidden="true">🎭</span>
+              <span class="film-card__badge"><span class="note">6.5</span><span class="sur10">/10</span></span>
+            </div>
+            <div class="film-card__body">
+              <span class="film-card__tag">Comédie</span>
+              <h3>Le Mariage de Trop</h3>
+              <p class="film-card__excerpt">Une comédie de mariage complètement absurde, portée par un timing comique irréprochable et un scénario qui s'étire un peu.</p>
+              <a href="#" class="film-card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+          <article class="film-card">
+            <div class="film-card__poster film-card__poster--orange">
+              <span aria-hidden="true">🐉</span>
+              <span class="film-card__badge"><span class="note">9</span><span class="sur10">/10</span></span>
+            </div>
+            <div class="film-card__body">
+              <span class="film-card__tag">Animation</span>
+              <h3>Le Dragon d'Encre</h3>
+              <p class="film-card__excerpt">Une animation dessinée à la main d'une beauté rare, portée par une bande-son qui donne des frissons dès la première scène.</p>
+              <a href="#" class="film-card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+          <article class="film-card">
+            <div class="film-card__poster film-card__poster--violet">
+              <span aria-hidden="true">🛸</span>
+              <span class="film-card__badge"><span class="note">5</span><span class="sur10">/10</span></span>
+            </div>
+            <div class="film-card__body">
+              <span class="film-card__tag">Science-fiction</span>
+              <h3>Orbite Zéro</h3>
+              <p class="film-card__excerpt">Belles idées, exécution poussive : ce huis clos spatial s'essouffle avant même d'atteindre son deuxième acte.</p>
+              <a href="#" class="film-card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         BANNIÈRE CTA
+         ========================================================== -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2>Un film à me faire découvrir ?</h2>
+        <p>J'ajoute régulièrement de nouvelles critiques — dis-moi ce que je devrais voir ensuite.</p>
+        <a href="backstage.html" class="btn btn--primary">Voir mon parcours</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================
+       FOOTER
+       ========================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="index.html" class="logo">
+          <span class="logo__mark" aria-hidden="true">🍿</span>
+          Le Club Pop-Corn
+        </a>
+        <div class="social-links">
+          <a href="#" aria-label="Le Club Pop-Corn sur Instagram">IG</a>
+          <a href="#" aria-label="Le Club Pop-Corn sur X">X</a>
+          <a href="#" aria-label="Le Club Pop-Corn sur YouTube">YT</a>
+        </div>
+        <p class="footer-copy">&copy; <span id="anneeCourante">2026</span> Le Club Pop-Corn. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

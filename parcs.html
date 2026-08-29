@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parcs d'attractions — Le Club Pop-Corn</title>
+  <meta name="description" content="Carte interactive des parcs d'attractions visités et classements des parcs, attractions et spectacles préférés du Club Pop-Corn.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Leaflet.js (OpenStreetMap — gratuit, aucune clé API requise) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu-principal">Aller au contenu</a>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ==========================================================
+       HEADER / NAVIGATION
+       ========================================================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <span class="logo__mark" aria-hidden="true">🍿</span>
+        Le Club Pop-Corn
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-menu__links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="parcs.html" aria-current="page">Parcs d'attractions</a></li>
+          <li><a href="cine.html">Pop-Corn &amp; Ciné</a></li>
+          <li><a href="backstage.html">Backstage</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+
+    <!-- ==========================================================
+         EN-TÊTE DE PAGE
+         ========================================================== -->
+    <section class="page-hero halftone">
+      <div class="container">
+        <p class="eyebrow" style="background: var(--color-secondaire);">5 parcs et ça continue</p>
+        <h1>Mes visites de parcs</h1>
+        <p>Chaque épingle sur la carte correspond à un séjour vécu. Clique dessus pour voir l'année de visite et accéder au compte-rendu complet.</p>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         CARTE INTERACTIVE LEAFLET
+         ========================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="map-wrapper">
+          <div id="carte-parcs" role="application" aria-label="Carte interactive des parcs d'attractions visités"></div>
+        </div>
+        <p style="margin-top:1rem; font-size:0.85rem; color:#555;">
+          Fond de carte © contributeurs OpenStreetMap. Astuce : clique sur la carte avant d'utiliser la molette pour zoomer.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         CLASSEMENTS
+         ========================================================== -->
+    <section class="section section--subtil">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text">
+            <p class="eyebrow">Les tops du club</p>
+            <h2>Mes classements</h2>
+          </div>
+        </div>
+
+        <div class="ranking-grid">
+
+          <div class="ranking-list" id="classement-parcs">
+            <h3>🏰 Top Parcs</h3>
+            <ol>
+              <li><span class="rank">1.</span> Europa-Park</li>
+              <li><span class="rank">2.</span> Disneyland Paris</li>
+              <li><span class="rank">3.</span> PortAventura</li>
+              <li><span class="rank">4.</span> Parc Astérix</li>
+              <li><span class="rank">5.</span> Futuroscope</li>
+            </ol>
+          </div>
+
+          <div class="ranking-list" id="classement-attractions">
+            <h3>🎢 Top Attractions</h3>
+            <ol>
+              <li><span class="rank">1.</span> Blue Fire (Europa-Park)</li>
+              <li><span class="rank">2.</span> Crystal Lagoon (PortAventura)</li>
+              <li><span class="rank">3.</span> Tonnerre de Zeus (Astérix)</li>
+              <li><span class="rank">4.</span> Big Thunder Mountain (Disney)</li>
+              <li><span class="rank">5.</span> Mission 2 (Futuroscope)</li>
+            </ol>
+          </div>
+
+          <div class="ranking-list" id="classement-spectacles">
+            <h3>🎭 Top Spectacles</h3>
+            <ol>
+              <li><span class="rank">1.</span> Disney Dreams! (Disneyland Paris)</li>
+              <li><span class="rank">2.</span> Cinéscénie (Futuroscope)</li>
+              <li><span class="rank">3.</span> Fantasy Water Show (PortAventura)</li>
+              <li><span class="rank">4.</span> Le Défilé (Astérix)</li>
+              <li><span class="rank">5.</span> Feu d'artifice (Europa-Park)</li>
+            </ol>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         BANNIÈRE CTA
+         ========================================================== -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2>Un parc à me conseiller ?</h2>
+        <p>Je suis toujours partant pour ajouter une nouvelle épingle sur la carte.</p>
+        <a href="backstage.html" class="btn btn--primary">Découvrir mon parcours</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================
+       FOOTER
+       ========================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="index.html" class="logo">
+          <span class="logo__mark" aria-hidden="true">🍿</span>
+          Le Club Pop-Corn
+        </a>
+        <div class="social-links">
+          <a href="#" aria-label="Le Club Pop-Corn sur Instagram">IG</a>
+          <a href="#" aria-label="Le Club Pop-Corn sur X">X</a>
+          <a href="#" aria-label="Le Club Pop-Corn sur YouTube">YT</a>
+        </div>
+        <p class="footer-copy">&copy; <span id="anneeCourante">2026</span> Le Club Pop-Corn. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Leaflet.js chargé avant script.js pour que L soit disponible -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="script.js"></script>
+</body>
+</html>

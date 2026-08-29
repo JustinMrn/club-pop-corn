@@ -3,10 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Le Club Pop-Corn — Cinéma, séries &amp; critiques BD</title>
-  <meta name="description" content="Le Club Pop-Corn : critiques de films et séries avec un ton pop-art et BD. Rejoignez le club, débattez, notez, dévorez du pop-corn.">
+  <title>Le Club Pop-Corn — Parcs, ciné &amp; coulisses du loisir</title>
+  <meta name="description" content="Le blog perso d'un passionné de parcs d'attractions, de cinéma et des coulisses du monde du loisir, avec une esthétique BD pop-art.">
 
-  <!-- Google Fonts : Bangers (titres) + Fredoka (corps de texte) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -17,6 +16,7 @@
 <body>
 
   <a class="skip-link" href="#contenu-principal">Aller au contenu</a>
+  <div class="nav-overlay" id="navOverlay"></div>
 
   <!-- ==========================================================
        HEADER / NAVIGATION
@@ -35,11 +35,10 @@
       <nav class="nav-menu" id="navMenu">
         <ul class="nav-menu__links">
           <li><a href="index.html" aria-current="page">Accueil</a></li>
-          <li><a href="critiques.html">Critiques</a></li>
-          <li><a href="a-propos.html">À propos</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="parcs.html">Parcs d'attractions</a></li>
+          <li><a href="cine.html">Pop-Corn &amp; Ciné</a></li>
+          <li><a href="backstage.html">Backstage</a></li>
         </ul>
-        <a href="contact.html" class="btn btn--primary">Rejoindre le club</a>
       </nav>
     </div>
   </header>
@@ -47,89 +46,72 @@
   <main id="contenu-principal">
 
     <!-- ==========================================================
-         HERO
+         HERO — 2 colonnes : présentation + dernière visite
          ========================================================== -->
     <section class="hero">
       <div class="container">
-        <div class="hero__content">
-          <p class="eyebrow">Nouveau numéro chaque semaine</p>
-          <h1 class="hero__title">On parle <span>cinéma</span>,<br>on n'chuchote pas.</h1>
-          <p class="hero__text">
-            Critiques sans filtre, coups de cœur, séries binge-watchées trop vite :
-            le Club Pop-Corn décortique le 7e art avec des mots simples et beaucoup
-            trop de pop-corn renversé sur le canapé.
+
+        <div class="intro-card">
+          <div class="intro-card__avatar" aria-hidden="true">🎢</div>
+          <h1>Salut, moi c'est le Club Pop-Corn</h1>
+          <p>
+            Passionné de parcs d'attractions, accro aux salles obscures et ancien
+            saisonnier dans le monde du loisir : ici je raconte mes visites, mes
+            critiques de films et les coulisses que peu de visiteurs voient.
           </p>
-          <div class="hero__actions">
-            <a href="critiques.html" class="btn btn--primary">Voir les critiques</a>
-            <a href="a-propos.html" class="btn">Découvrir le club</a>
+          <div class="intro-card__actions">
+            <a href="backstage.html" class="btn btn--primary">Mon parcours</a>
+            <a href="parcs.html" class="btn">Voir la carte des parcs</a>
           </div>
         </div>
 
-        <div class="hero__visual">
-          <div class="hero__frame">
-            <span class="hero__frame-emoji" aria-hidden="true">🎬</span>
+        <a href="parcs.html" class="visit-card">
+          <span class="visit-card__badge">Dernier séjour</span>
+          <span class="visit-card__emoji" aria-hidden="true">🎡</span>
+          <div class="visit-card__content">
+            <p class="eyebrow">Ma dernière visite</p>
+            <h2>Europa-Park, Allemagne</h2>
+            <p class="visit-card__date">Séjour de 3 jours · Juillet 2024</p>
           </div>
-          <div class="hero__badge">Coup<br>de cœur !</div>
-        </div>
+        </a>
+
       </div>
     </section>
 
     <!-- ==========================================================
-         GRILLE BD — DERNIÈRES CRITIQUES
+         GRILLE 3 CARTES — Tops
          ========================================================== -->
-    <section class="section halftone" id="critiques">
+    <section class="section halftone">
       <div class="container">
         <div class="section-head">
           <div class="section-head__text">
-            <p class="eyebrow" style="background: var(--color-secondaire);">Fraîchement publiées</p>
-            <h2>Les dernières critiques</h2>
+            <p class="eyebrow" style="background: var(--color-secondaire);">Les classements du club</p>
+            <h2>Mes tops du moment</h2>
           </div>
-          <a href="critiques.html" class="btn btn--sm">Tout le catalogue →</a>
         </div>
 
-        <div class="card-grid">
+        <div class="top-grid">
 
-          <!-- Carte 1 -->
-          <article class="card">
-            <div class="card__poster card__poster--violet">
-              <span aria-hidden="true">👾</span>
-              <span class="card__rating">4.5<span style="font-size:0.6em;">/5</span></span>
-            </div>
-            <div class="card__body">
-              <span class="card__tag">Science-fiction</span>
-              <h3>Néon Fracture</h3>
-              <p class="card__excerpt">Un space-opera visuellement ébouriffant qui compense un scénario simple par une mise en scène qui claque.</p>
-              <a href="critiques.html" class="card__link">Lire la critique →</a>
-            </div>
-          </article>
+          <a href="parcs.html#classement-parcs" class="top-card">
+            <div class="top-card__icon" style="background: var(--color-marque-alt);" aria-hidden="true">🏰</div>
+            <h3>Top Parcs</h3>
+            <p>Mon classement des parcs d'attractions visités, du plus marquant au plus décevant.</p>
+            <span class="btn btn--sm">Voir le top →</span>
+          </a>
 
-          <!-- Carte 2 -->
-          <article class="card">
-            <div class="card__poster card__poster--orange">
-              <span aria-hidden="true">🕵️</span>
-              <span class="card__rating">3.5<span style="font-size:0.6em;">/5</span></span>
-            </div>
-            <div class="card__body">
-              <span class="card__tag">Thriller</span>
-              <h3>L'Heure Grise</h3>
-              <p class="card__excerpt">Une enquête glaçante à Marseille, portée par un duo d'acteurs impeccable mais un dernier acte trop pressé.</p>
-              <a href="critiques.html" class="card__link">Lire la critique →</a>
-            </div>
-          </article>
+          <a href="parcs.html#classement-attractions" class="top-card">
+            <div class="top-card__icon" style="background: var(--color-secondaire);" aria-hidden="true">🎢</div>
+            <h3>Top Attractions</h3>
+            <p>Les montagnes russes et dark rides qui m'ont vraiment retourné l'estomac.</p>
+            <span class="btn btn--sm">Voir le top →</span>
+          </a>
 
-          <!-- Carte 3 -->
-          <article class="card">
-            <div class="card__poster card__poster--menthe">
-              <span aria-hidden="true">👑</span>
-              <span class="card__rating">5<span style="font-size:0.6em;">/5</span></span>
-            </div>
-            <div class="card__body">
-              <span class="card__tag">Série · Saison 2</span>
-              <h3>Couronne de Poche</h3>
-              <p class="card__excerpt">La série la plus jubilatoire de l'année : dialogues affûtés, casting parfait, twist final qui laisse sur le carreau.</p>
-              <a href="critiques.html" class="card__link">Lire la critique →</a>
-            </div>
-          </article>
+          <a href="parcs.html#classement-spectacles" class="top-card">
+            <div class="top-card__icon" style="background: var(--color-extra);" aria-hidden="true">🎭</div>
+            <h3>Top Spectacles</h3>
+            <p>Les shows et parades qui méritent qu'on pose son pop-corn pour les regarder.</p>
+            <span class="btn btn--sm">Voir le top →</span>
+          </a>
 
         </div>
       </div>
@@ -140,9 +122,9 @@
          ========================================================== -->
     <section class="cta-banner">
       <div class="container">
-        <h2>Rejoins la bande du Club Pop-Corn</h2>
-        <p>Reçois nos critiques avant tout le monde, vote pour le prochain film du club, et débats avec une bande de cinéphiles un peu trop passionnés.</p>
-        <a href="contact.html" class="btn btn--primary">Je rejoins le club</a>
+        <h2>Envie de suivre mes prochaines aventures ?</h2>
+        <p>Nouveaux comptes-rendus de parcs, critiques de films et anecdotes de coulisses publiés régulièrement.</p>
+        <a href="backstage.html" class="btn btn--primary">Lire le journal</a>
       </div>
     </section>
 
@@ -153,46 +135,17 @@
        ========================================================== -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
-
-        <div class="footer-brand">
-          <a href="index.html" class="logo">
-            <span class="logo__mark" aria-hidden="true">🍿</span>
-            Le Club Pop-Corn
-          </a>
-          <p>Le club des cinéphiles qui préfèrent parler franc plutôt que citer des étoiles sans les justifier.</p>
-          <div class="social-links" style="margin-top:1.2rem;">
-            <a href="#" aria-label="Le Club Pop-Corn sur Instagram">IG</a>
-            <a href="#" aria-label="Le Club Pop-Corn sur X">X</a>
-            <a href="#" aria-label="Le Club Pop-Corn sur YouTube">YT</a>
-          </div>
+      <div class="footer-inner">
+        <a href="index.html" class="logo">
+          <span class="logo__mark" aria-hidden="true">🍿</span>
+          Le Club Pop-Corn
+        </a>
+        <div class="social-links">
+          <a href="#" aria-label="Le Club Pop-Corn sur Instagram">IG</a>
+          <a href="#" aria-label="Le Club Pop-Corn sur X">X</a>
+          <a href="#" aria-label="Le Club Pop-Corn sur YouTube">YT</a>
         </div>
-
-        <div class="footer-col">
-          <h6>Navigation</h6>
-          <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="critiques.html">Critiques</a></li>
-            <li><a href="a-propos.html">À propos</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h6>Newsletter</h6>
-          <p style="color:#cfcfcf; margin-bottom:0.4rem;">Une critique par semaine, zéro spam.</p>
-          <form class="newsletter-form" id="newsletterForm" novalidate>
-            <label for="newsletterEmail" class="sr-only" style="position:absolute; left:-9999px;">Adresse e-mail</label>
-            <input type="email" id="newsletterEmail" name="email" placeholder="ton@email.com" required>
-            <button type="submit" class="btn btn--primary btn--sm">S'abonner</button>
-          </form>
-        </div>
-
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; <span id="anneeCourante">2026</span> Le Club Pop-Corn. Tous droits réservés.</p>
-        <p><a href="#">Mentions légales</a></p>
+        <p class="footer-copy">&copy; <span id="anneeCourante">2026</span> Le Club Pop-Corn. Tous droits réservés.</p>
       </div>
     </div>
   </footer>
