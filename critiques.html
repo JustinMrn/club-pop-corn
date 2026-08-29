@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Critiques — Le Club Pop-Corn</title>
+  <meta name="description" content="Toutes les critiques de films et séries du Club Pop-Corn : filtre par genre et découvre nos coups de cœur et nos coups de gueule.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu-principal">Aller au contenu</a>
+
+  <!-- ==========================================================
+       HEADER / NAVIGATION
+       ========================================================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <span class="logo__mark" aria-hidden="true">🍿</span>
+        Le Club Pop-Corn
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-menu__links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="critiques.html" aria-current="page">Critiques</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn--primary">Rejoindre le club</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+
+    <!-- ==========================================================
+         EN-TÊTE DE PAGE
+         ========================================================== -->
+    <section class="page-hero halftone">
+      <div class="container">
+        <p class="eyebrow">9 critiques et ça continue</p>
+        <h1>Le catalogue du club</h1>
+        <p>Filtre par genre pour trouver ta prochaine obsession, ou parcours tout le catalogue si tu as l'après-midi devant toi.</p>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         FILTRES + GRILLE DE CRITIQUES
+         ========================================================== -->
+    <section class="section">
+      <div class="container">
+
+        <div class="filter-bar" role="group" aria-label="Filtrer les critiques par genre">
+          <button class="filter-btn is-active" data-filter="tous">Tous</button>
+          <button class="filter-btn" data-filter="science-fiction">Science-fiction</button>
+          <button class="filter-btn" data-filter="thriller">Thriller</button>
+          <button class="filter-btn" data-filter="comedie">Comédie</button>
+          <button class="filter-btn" data-filter="animation">Animation</button>
+          <button class="filter-btn" data-filter="serie">Séries</button>
+        </div>
+
+        <div class="card-grid" id="critiquesGrid">
+
+          <article class="card" data-category="science-fiction">
+            <div class="card__poster card__poster--violet">
+              <span aria-hidden="true">👾</span>
+              <span class="card__rating">4.5<span style="font-size:0.6em;">/5</span></span>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Science-fiction</span>
+              <h3>Néon Fracture</h3>
+              <p class="card__excerpt">Un space-opera visuellement ébouriffant qui compense un scénario simple par une mise en scène qui claque.</p>
+              <a href="#" class="card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="thriller">
+            <div class="card__poster card__poster--orange">
+              <span aria-hidden="true">🕵️</span>
+              <span class="card__rating">3.5<span style="font-size:0.6em;">/5</span></span>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Thriller</span>
+              <h3>L'Heure Grise</h3>
+              <p class="card__excerpt">Une enquête glaçante à Marseille, portée par un duo d'acteurs impeccable mais un dernier acte trop pressé.</p>
+              <a href="#" class="card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="serie">
+            <div class="card__poster card__poster--menthe">
+              <span aria-hidden="true">👑</span>
+              <span class="card__rating">5<span style="font-size:0.6em;">/5</span></span>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Série · Saison 2</span>
+              <h3>Couronne de Poche</h3>
+              <p class="card__excerpt">La série la plus jubilatoire de l'année : dialogues affûtés, casting parfait, twist final qui laisse sur le carreau.</p>
+              <a href="#" class="card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="comedie">
+            <div class="card__poster card__poster--rose">
+              <span aria-hidden="true">🎭</span>
+              <span class="card__rating">4<span style="font-size:0.6em;">/5</span></span>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Comédie</span>
+              <h3>Le Mariage de Trop</h3>
+              <p class="card__excerpt">Une comédie de mariage complètement absurde, portée par un timing comique irréprochable et deux seconds rôles qui volent le film.</p>
+              <a href="#" class="card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="animation">
+            <div class="card__poster card__poster--orange">
+              <span aria-hidden="true">🐉</span>
+              <span class="card__rating">4.5<span style="font-size:0.6em;">/5</span></span>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Animation</span>
+              <h3>Le Dragon d'Encre</h3>
+              <p class="card__excerpt">Une animation dessinée à la main d'une beauté rare, portée par une bande-son qui donne des frissons dès la première scène.</p>
+              <a href="#" class="card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="science-fiction">
+            <div class="card__poster card__poster--violet">
+              <span aria-hidden="true">🛸</span>
+              <span class="card__rating">3<span style="font-size:0.6em;">/5</span></span>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Science-fiction</span>
+              <h3>Orbite Zéro</h3>
+              <p class="card__excerpt">Belles idées, exécution poussive : ce huis clos spatial s'essouffle avant même d'atteindre son deuxième acte.</p>
+              <a href="#" class="card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="thriller">
+            <div class="card__poster card__poster--menthe">
+              <span aria-hidden="true">🔪</span>
+              <span class="card__rating">4<span style="font-size:0.6em;">/5</span></span>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Thriller</span>
+              <h3>Dernière Séance</h3>
+              <p class="card__excerpt">Un huis clos anxiogène dans un cinéma abandonné, avec un twist final qu'on n'a vraiment pas vu venir.</p>
+              <a href="#" class="card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="serie">
+            <div class="card__poster card__poster--rose">
+              <span aria-hidden="true">🏫</span>
+              <span class="card__rating">4<span style="font-size:0.6em;">/5</span></span>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Série · Saison 1</span>
+              <h3>Casiers Sanglants</h3>
+              <p class="card__excerpt">Un teen drama qui ose être bête méchant et drôle en même temps, sans jamais perdre le fil de son intrigue.</p>
+              <a href="#" class="card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="comedie">
+            <div class="card__poster card__poster--violet">
+              <span aria-hidden="true">🍕</span>
+              <span class="card__rating">3.5<span style="font-size:0.6em;">/5</span></span>
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Comédie</span>
+              <h3>Colocs à Vie</h3>
+              <p class="card__excerpt">Une comédie de coloc sympathique qui ne réinvente rien, mais qui fait passer un bon moment sans prétention.</p>
+              <a href="#" class="card__link">Lire la critique →</a>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="empty-state" id="emptyState">
+          <h3 style="margin-bottom:0.4rem;">Aucune critique dans ce genre pour l'instant</h3>
+          <p style="margin-bottom:0;">On y travaille — reviens vite ou choisis un autre filtre.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         BANNIÈRE CTA
+         ========================================================== -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2>Une critique à proposer ?</h2>
+        <p>Le club est toujours preneur d'avis contradictoires. Écris-nous et on en débat autour d'un pop-corn.</p>
+        <a href="contact.html" class="btn btn--primary">Nous contacter</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================
+       FOOTER
+       ========================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo__mark" aria-hidden="true">🍿</span>
+            Le Club Pop-Corn
+          </a>
+          <p>Le club des cinéphiles qui préfèrent parler franc plutôt que citer des étoiles sans les justifier.</p>
+          <div class="social-links" style="margin-top:1.2rem;">
+            <a href="#" aria-label="Le Club Pop-Corn sur Instagram">IG</a>
+            <a href="#" aria-label="Le Club Pop-Corn sur X">X</a>
+            <a href="#" aria-label="Le Club Pop-Corn sur YouTube">YT</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h6>Navigation</h6>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="critiques.html">Critiques</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h6>Newsletter</h6>
+          <p style="color:#cfcfcf; margin-bottom:0.4rem;">Une critique par semaine, zéro spam.</p>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="sr-only" style="position:absolute; left:-9999px;">Adresse e-mail</label>
+            <input type="email" id="newsletterEmail" name="email" placeholder="ton@email.com" required>
+            <button type="submit" class="btn btn--primary btn--sm">S'abonner</button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="anneeCourante">2026</span> Le Club Pop-Corn. Tous droits réservés.</p>
+        <p><a href="#">Mentions légales</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
